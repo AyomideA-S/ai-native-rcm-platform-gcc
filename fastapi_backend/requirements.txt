@@ -31,7 +31,7 @@ fastapi==0.115.6
 fastapi-cli==0.0.7
 fastapi-mail==1.4.1
 fastapi-pagination==0.13.3
-fastapi-users==13.0.0
+fastapi-users==15.0.2
 fastapi-users-db-sqlalchemy==7.0.0
 filelock==3.16.1
 fsspec==2025.9.0
