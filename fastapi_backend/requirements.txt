@@ -102,7 +102,7 @@ typer==0.15.1
 typing_extensions==4.12.2
 urllib3==2.3.0
 uvicorn==0.34.0
-virtualenv==20.28.1
+virtualenv==20.36.1
 watchdog==5.0.3
 watchfiles==1.0.3
 webencodings==0.5.1
